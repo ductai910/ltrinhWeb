@@ -11,13 +11,13 @@ $skills = ['HTML/CSS', 'PHP', 'MySQL', 'Git/GitHub'];
 $projects = [
     [
         'name' => 'Hệ thống quản lý khóa học và đăng ký học phần (Nhóm 2)',
-        'desc' => 'Website PHP & MySQL cho phép sinh viên đăng ký học phần, quản trị viên quản lý khóa học. Vai trò: [thiết kế CSDL / làm giao diện / viết chức năng đăng ký...].',
-        'link' => 'https://github.com/ductai910/ltWeb',
+        'desc' => 'Website PHP & MySQL cho phép sinh viên đăng ký học phần, quản trị viên quản lý khóa học.',
+        'link' => 'https://github.com/ductai910/ltrinhWeb',
     ],
     [
         'name' => 'Bài tập thực hành Lập trình Web (9 buổi)',
         'desc' => 'Các bài thực hành HTML, CSS, PHP, MySQL trong học phần.',
-        'link' => 'https://github.com/ductai910/ltWeb',
+        'link' => 'https://github.com/ductai910/ltrinhWeb',
     ],
 ];
 ?>

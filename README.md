@@ -14,20 +14,23 @@ Repository lưu bài tập thực hành của học phần Lập trình Web (9 b
 ```
 
 ## Cách chạy local
-**XAMPP:** clone vào `C:\xampp\htdocs`, Start Apache + MySQL, mở `http://localhost/<ten-repo>/`.
-
+**XAMPP:** clone vào `C:\xampp\htdocs`, Start Apache + MySQL, mở `http://localhost/ltrinhWeb/`.
+```
+cd C:\xampp\htdocs
+git clone https://github.com/ductai910/ltrinhWeb.git
+```
 **PHP built-in server:**
-```bash
-git clone https://github.com/<ten-tai-khoan>/<ten-repo>.git
-cd <ten-repo>
+```
+git clone https://github.com/ductai910/ltrinhWeb.git
+cd ltrinhWeb
 php -S localhost:8000
 ```
 Mở `http://localhost:8000`.
-
 ## Môi trường
-- PHP: [8.5.13 (bản CLI, build ngày 18/11/2026, ZTS Visual C++ 2022 x64)] - MySQL: [đMariaDB 10.11.19, client mysql.exe Ver 15.1, Win64 (AMD64)]
+- PHP: 8.5.13 (CLI, ZTS Visual C++ 2022 x64)
+- MySQL: MariaDB 10.11.19 (XAMPP), client `mysql.exe` Ver 15.1, Win64
 - Ảnh kiểm tra phiên bản: xem thư mục `screenshots/`
-
+![Phiên bản PHP và MySQL](screenshots/phien-ban-php-mysql.png)
 ## Bài tập đã làm
 | Buổi | Nội dung | Thư mục |
 |------|----------|---------|
