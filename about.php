@@ -4,7 +4,7 @@ $name  = 'Nguyễn Đức Tài';
 $mssv  = '225002034';
 $class = 'CNTT D2025B';
 $email = 'ngductai0910@gmail.com';
-$intro = 'Em là sinh viên năm 2 đang theo chuyên ngành Công Nghệ Thông Tin,là học sinh lớp CNTT D2025B khoa ToánCNTT.';
+$intro = 'Em là sinh viên năm 2 đang theo chuyên ngành Công nghệ Thông tin, lớp CNTT D2025B, khoa Toán - CNTT.';
 
 $skills = ['HTML/CSS', 'PHP', 'MySQL', 'Git/GitHub'];
 
@@ -27,36 +27,43 @@ $projects = [
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><?= htmlspecialchars($pageTitle) ?> | <?= htmlspecialchars($name) ?></title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/giaodien.css">
 </head>
 <body>
     <header>
-        <h1><?= htmlspecialchars($name) ?></h1>
         <nav>
             <a href="index.php">Trang chủ</a>
-            <a href="about.php">Giới thiệu</a>
+            <a href="about.php" aria-current="page">Giới thiệu</a>
         </nav>
+        <div>
+            <h1><?= htmlspecialchars($name) ?></h1>
+            <p class="mo-ta">Sinh viên Công nghệ Thông tin, lớp <?= htmlspecialchars($class) ?></p>
+        </div>
     </header>
-    <main>
-        <h2>Thông tin cá nhân</h2>
-        <ul>
-            <li>MSSV: <?= htmlspecialchars($mssv) ?></li>
-            <li>Lớp: <?= htmlspecialchars($class) ?></li>
-            <li>Email: <?= htmlspecialchars($email) ?></li>
-        </ul>
-        <p><?= htmlspecialchars($intro) ?></p>
+    <main class="hai-cot">
+        <aside class="ho-so">
+            <dl>
+                <dt>MSSV</dt><dd><?= htmlspecialchars($mssv) ?></dd>
+                <dt>Lớp</dt><dd><?= htmlspecialchars($class) ?></dd>
+                <dt>Email</dt><dd><a href="mailto:<?= htmlspecialchars($email) ?>"><?= htmlspecialchars($email) ?></a></dd>
+            </dl>
+            <h2>Kỹ năng</h2>
+            <ul class="ky-nang">
+                <?php foreach ($skills as $s): ?><li><?= htmlspecialchars($s) ?></li><?php endforeach; ?>
+            </ul>
+        </aside>
 
-        <h2>Kỹ năng</h2>
-        <ul>
-            <?php foreach ($skills as $s): ?><li><?= htmlspecialchars($s) ?></li><?php endforeach; ?>
-        </ul>
-
-        <h2>Các dự án đã làm</h2>
-        <?php foreach ($projects as $p): ?>
-            <h3><?= htmlspecialchars($p['name']) ?></h3>
-            <p><?= htmlspecialchars($p['desc']) ?></p>
-            <p><a href="<?= htmlspecialchars($p['link']) ?>">Xem dự án</a></p>
-        <?php endforeach; ?>
+        <section>
+            <p class="loi-gioi-thieu"><?= htmlspecialchars($intro) ?></p>
+            <h2>Các dự án đã làm</h2>
+            <?php foreach ($projects as $p): ?>
+                <article class="du-an">
+                    <h3><?= htmlspecialchars($p['name']) ?></h3>
+                    <p><?= htmlspecialchars($p['desc']) ?></p>
+                    <a href="<?= htmlspecialchars($p['link']) ?>">Xem dự án trên GitHub</a>
+                </article>
+            <?php endforeach; ?>
+        </section>
     </main>
     <footer>&copy; <?= date('Y') ?> <?= htmlspecialchars($name) ?></footer>
 </body>

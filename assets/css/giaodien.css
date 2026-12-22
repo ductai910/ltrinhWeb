@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap');
+
+:root {
+    --nen: #f6f8fc;
+    --the: #ffffff;
+    --chu: #14213d;
+    --phu: #55627a;
+    --xanh: #2747d9;
+    --vang: #ffd447;
+    --vien: #d9e0ee;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+    background: var(--nen);
+    color: var(--chu);
+    line-height: 1.7;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+a { color: var(--xanh); }
+a:focus-visible { outline: 3px solid var(--vang); outline-offset: 3px; }
+
+/* Phần đầu trang */
+header { background: var(--xanh); color: #fff; padding: 20px 20px 48px; }
+header > * { max-width: 920px; margin-inline: auto; }
+nav { display: flex; gap: 8px; justify-content: flex-end; }
+nav a { color: #fff; text-decoration: none; padding: 6px 16px; border-radius: 999px; font-weight: 600; }
+nav a:hover { background: rgba(255,255,255,.15); }
+nav a[aria-current="page"] { background: var(--vang); color: var(--chu); }
+h1 { font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 800; line-height: 1.15; margin-top: 36px; text-wrap: balance; }
+.mo-ta { margin-top: 8px; opacity: .9; }
+
+main { width: 100%; max-width: 960px; margin: 0 auto; padding: 36px 20px 48px; flex: 1; }
+h2 { font-size: 1.35rem; margin-bottom: 16px; }
+
+/* Trang chủ: 9 buổi học */
+.ds-buoi { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.ds-buoi a {
+    display: flex; align-items: baseline; gap: 14px;
+    background: var(--the); border: 1px solid var(--vien); border-radius: 14px;
+    padding: 20px 22px; color: var(--chu); text-decoration: none; font-weight: 600;
+}
+.ds-buoi .so { font-size: 2.4rem; font-weight: 800; color: var(--xanh); line-height: 1; font-variant-numeric: tabular-nums; }
+.ds-buoi a:hover { background: var(--vang); border-color: var(--vang); }
+.ds-buoi a:hover .so { color: var(--chu); }
+.phien-ban { margin-top: 24px; color: var(--phu); font-size: .9rem; }
+
+/* Trang giới thiệu */
+.hai-cot { display: grid; grid-template-columns: 300px 1fr; gap: 40px; align-items: start; }
+.ho-so { background: var(--the); border: 1px solid var(--vien); border-top: 6px solid var(--vang); border-radius: 14px; padding: 24px; }
+.ho-so dt { color: var(--phu); font-size: .85rem; }
+.ho-so dd { font-weight: 600; margin-bottom: 14px; overflow-wrap: anywhere; }
+.ho-so h2 { margin-top: 12px; font-size: 1.1rem; }
+.ky-nang { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.ky-nang li { border: 1px solid var(--vien); border-radius: 999px; padding: 4px 14px; font-size: .9rem; }
+.loi-gioi-thieu { font-size: 1.15rem; margin-bottom: 36px; max-width: 60ch; }
+.du-an { border-top: 1px solid var(--vien); padding: 22px 0; }
+.du-an h3 { font-size: 1.1rem; line-height: 1.5; }
+.du-an p { color: var(--phu); margin: 6px 0 10px; }
+.du-an a { font-weight: 600; }
+
+footer { text-align: center; padding: 20px; color: var(--phu); border-top: 1px solid var(--vien); font-size: .9rem; }
+
+@media (max-width: 720px) {
+    .hai-cot { grid-template-columns: 1fr; }
+    .ds-buoi { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 440px) { .ds-buoi { grid-template-columns: 1fr; } }
